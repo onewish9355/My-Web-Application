@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Specialists</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="specialists-page">
+    <div class="language-switcher">
+        <label for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="sw">Kiswahili</option>
+        </select>
+    </div>
+
+    <header class="specialists-header">
+        <a class="back-link" href="index.html" data-i18n="backHome">Back to home</a>
+        <h1 data-i18n="specialistsTitle">Choose a specialist</h1>
+        <p data-i18n="specialistsSubtitle">Find the right medical specialist for your needs.</p>
+    </header>
+
+    <main class="specialist-grid">
+        <article class="specialist-card">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=85" alt="Skin examination">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Dermatologist">
+                <h2 data-i18n="skinSpecialist">Dermatologist</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img class="heart-image" src="images/heart.jpg" alt="Human heart medical image">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Cardiologist">
+                <h2 data-i18n="heartSpecialist">Cardiologist</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="images/pediatrician.jpg" alt="Pediatrician examining a child">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Pediatrician">
+                <h2 data-i18n="childSpecialist">Pediatrician</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="images/ophthalmologist.jpg" alt="Ophthalmologist eye examination">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Ophthalmologist">
+                <h2 data-i18n="eyeSpecialist">Ophthalmologist</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="images/denist.jpg" alt="Dentist dental examination">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Dentist">
+                <h2 data-i18n="dentalSpecialist">Dentist</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85" alt="Women's health consultation">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Gynecologist">
+                <h2 data-i18n="gynecologist">Gynecologist</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=800&q=85" alt="Brain and nervous system examination">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Neurologist">
+                <h2 data-i18n="neurologist">Neurologist</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=800&q=85" alt="Ear, nose, and throat examination">
+            <a class="specialist-card-link" href="hospitals.html?specialist=Otolaryngologist%20(ENT%20Specialist)">
+                <h2 data-i18n="entSpecialist">Otolaryngologist (ENT Specialist)</h2>
+            </a>
+        </article>
+        <article class="specialist-card">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=800&q=85" alt="General medical examination">
+            <a class="specialist-card-link" href="hospitals.html?specialist=General%20Practitioner">
+                <h2 data-i18n="generalSpecialist">General Practitioner</h2>
+            </a>
+        </article>
+    </main>
+
+    <script src="js/language.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\MSAD\HospitalDesktopApp\bin\Debug\net8.0-windows\HospitalDesktopApp.deps.json
+C:\Users\user\Desktop\MSAD\HospitalDesktopApp\bin\Debug\net8.0-windows\HospitalDesktopApp.runtimeconfig.json
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\bin\Debug\net8.0-windows\HospitalDesktopApp.dll
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\bin\Debug\net8.0-windows\HospitalDesktopApp.pdb
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.AssemblyInfoInputs.cache
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.AssemblyInfo.cs
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.csproj.CoreCompileInputs.cache
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\refint\HospitalDesktopApp.dll
+c:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.pdb
+C:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.genruntimeconfig.cache
+C:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\ref\HospitalDesktopApp.dll
+C:\Users\user\Desktop\MSAD\HospitalDesktopApp\bin\Debug\net8.0-windows\HospitalDesktopApp.exe
+C:\Users\user\Desktop\MSAD\HospitalDesktopApp\obj\Debug\net8.0-windows\HospitalDesktopApp.dll

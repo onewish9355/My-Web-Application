@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="language-switcher">
+        <label for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="sw">Kiswahili</option>
+        </select>
+    </div>
+
+    <header class="welcome">
+        <span data-i18n="welcome">Welcome to</span>
+    </header>
+
+    <main class="main-content">
+        <div class="application">
+            <img src="images/logo.PNG" alt="Application Logo" class="logo">
+            <h1 data-i18n="appName">MEDICAL SPECIALIST APPOINTMENT DESK (MSAD)</h1>
+        </div>
+    </main>
+
+    <section class="device-access" aria-labelledby="device-access-title">
+        <h2 id="device-access-title" data-i18n="deviceAccessTitle">Test on another device</h2>
+        <p data-i18n="deviceAccessText">Use this link on a phone, tablet, or computer connected to the same Wi-Fi.</p>
+        <a id="device-access-link" href="#" target="_blank" rel="noopener" data-i18n="deviceAccessLoading">Preparing access link...</a>
+    </section>
+
+    <footer class="bottom-buttons">
+        <button class="btn login-btn" onclick="openLogin()">
+            <span data-i18n="loginPrompt">If you Already registered then Login</span>
+        </button>
+        <button class="btn register-btn" onclick="openRegister()">
+            <span data-i18n="register">Register</span>
+        </button>
+    </footer>
+
+    <p class="project-credit">This project created by MUUMIN NGUDE</p>
+
+    <script src="js/language.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

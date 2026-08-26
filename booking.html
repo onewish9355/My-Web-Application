@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="booking-page">
+    <div class="language-switcher">
+        <label for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="sw">Kiswahili</option>
+        </select>
+    </div>
+
+    <main class="booking-shell">
+        <a class="back-link" id="booking-back" href="doctors.html" data-i18n="bookingBack">Back to doctors</a>
+        <section class="booking-card" aria-labelledby="booking-title">
+            <p class="booking-status" data-i18n="bookingConfirmed">Appointment details selected</p>
+            <h1 id="booking-title" data-i18n="bookingTitle">Booking details</h1>
+            <p class="booking-subtitle" data-i18n="bookingSubtitle">Review your appointment information before attending.</p>
+            <dl class="booking-details">
+                <div><dt data-i18n="bookingName">Name</dt><dd id="booking-name">Loading...</dd></div>
+                <div><dt data-i18n="bookingEmail">Email</dt><dd id="booking-email">Loading...</dd></div>
+                <div><dt data-i18n="bookingPhone">Phone number</dt><dd id="booking-phone">Loading...</dd></div>
+                <div><dt data-i18n="bookingSpecialist">Specialist category</dt><dd id="booking-specialist"></dd></div>
+                <div><dt data-i18n="bookingHospital">Hospital</dt><dd id="booking-hospital"></dd></div>
+                <div><dt data-i18n="bookingDoctor">Doctor</dt><dd id="booking-doctor"></dd></div>
+                <div><dt data-i18n="bookingDay">Available day</dt><dd id="booking-day"></dd></div>
+                <div><dt data-i18n="bookingTime">Available time</dt><dd id="booking-time"></dd></div>
+            </dl>
+            <p class="booking-message" id="booking-message" role="status"></p>
+            <button class="btn booking-ok" id="booking-ok" type="button" data-i18n="bookingOk">OK</button>
+        </section>
+    </main>
+
+    <script src="js/language.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>

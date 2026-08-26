@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose a Doctor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="doctor-page">
+    <div class="language-switcher">
+        <label for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select" aria-label="Choose language">
+            <option value="en">English</option>
+            <option value="sw">Kiswahili</option>
+        </select>
+    </div>
+
+    <header class="doctor-header">
+        <a class="back-link" id="doctor-back" href="hospitals.html" data-i18n="doctorBack">Back to hospitals</a>
+        <p class="booking-context" id="booking-context"></p>
+        <h1 data-i18n="doctorsTitle">Choose a doctor</h1>
+        <p data-i18n="doctorsSubtitle">Review available doctors and choose a time that works for you.</p>
+    </header>
+
+    <main class="doctor-content">
+        <form id="doctor-form">
+            <div class="doctor-list" id="doctor-list"></div>
+            <div class="doctor-actions">
+                <p class="selected-doctor" id="selected-doctor" data-i18n="selectedDoctor">Selected appointment: None</p>
+                <button class="btn continue-btn" id="doctor-continue" type="submit" disabled data-i18n="bookAppointment">Book appointment</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="js/language.js"></script>
+    <script src="js/doctors.js"></script>
+</body>
+
+</html>
